@@ -1,0 +1,53 @@
+{
+  "units": "mm",
+  "status": "Manufacturer reference parts, not confirmed identities or measurements of the user's sockets",
+  "usb_a_receptacle": {
+    "manufacturer": "GCT",
+    "part": "USB1046",
+    "description": "Single Type-A receptacle, horizontal surface mount",
+    "drawing_revision": "B5, 2025-07-15",
+    "source": "https://gct.co/files/drawings/usb1046.pdf",
+    "shell_face_width": 14.5,
+    "shell_face_height": 7.12,
+    "shell_face_dimension_tolerance": 0.38,
+    "mating_opening_width": 12.5,
+    "mating_opening_height": 5.12,
+    "body_depth_reference": 13.4,
+    "case_cutout_width": 15.5,
+    "case_cutout_height": 8.1,
+    "cutout_basis": "Maximum referenced shell dimensions plus 0.3 mm clearance on each side, rounded up to 0.1 mm"
+  },
+  "hdmi_type_a_receptacle": {
+    "manufacturer": "Kycon",
+    "part": "KDMIX-SL1-NS-WS-B15",
+    "description": "Type-A HDMI receptacle; reference part has an upright PCB mounting orientation",
+    "source": "https://www.kycon.com/Pub_Eng_Draw/KDMIX-SL1-NS-WS-B15.pdf",
+    "shell_face_width": 14.8,
+    "shell_face_height": 5.35,
+    "case_cutout_width": 15.7,
+    "case_cutout_height": 6.2,
+    "cutout_basis": "Bounding dimensions of the manufacturer's Reference Panel Cut Out, rotated to the user's wide-horizontal orientation",
+    "profile_note": "The case uses the reference cutout's rectangular bounding dimensions. The socket marker has the user's wide-top/narrow-bottom orientation; its lower width remains schematic."
+  },
+  "micro_usb_b_receptacle": {
+    "manufacturer": "GCT",
+    "part": "USB3075",
+    "description": "Micro-USB 2.0 Type-B horizontal receptacle, top-mount orientation",
+    "source": "https://gct.co/files/drawings/usb3075.pdf",
+    "shell_face_width": 7.4,
+    "shell_face_height": 2.6,
+    "case_cutout_width": 8.0,
+    "case_cutout_height": 3.2,
+    "cutout_basis": "Nominal drawing face plus 0.3 mm clearance per side, rounded up to 0.1 mm; reference part only"
+  },
+  "audio_trrs_receptacle": {
+    "manufacturer": "Same Sky (formerly CUI Devices)",
+    "part": "SJ1-43502PM",
+    "description": "Panel-mount 3.5 mm four-conductor audio jack, including bushing and nut",
+    "drawing_revision": "1.03, 2024-09-12",
+    "source": "https://www.sameskydevices.com/product/resource/sj1-43502pm.pdf",
+    "mating_plug_diameter": 3.5,
+    "bushing_panel_hole_diameter": 6.35,
+    "note": "Panel-mount reference only, not confirmed as the Pi 2B's PCB-mounted audio jack; case aperture must be sized for the actual Pi jack and plug body"
+  }
+}

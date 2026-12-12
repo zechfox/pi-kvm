@@ -1,0 +1,38 @@
+{
+  "units": "mm",
+  "status": "Official Raspberry Pi B+ mechanical reference, used nominally for Pi 2B's shared form factor; not measurements of the user's board",
+  "sources": {
+    "dxf": "https://pip.raspberrypi.com/documents/RP-008352-DS",
+    "pdf": "https://pip.raspberrypi.com/documents/RP-008351-DS",
+    "pi_2b_form_factor": "https://github.com/raspberrypi/documentation/blob/master/documentation/asciidoc/computers/sbcs/sbc-models.adoc#rpi2b"
+  },
+  "coordinate_mapping": "Original DXF X runs from the microSD PCB edge toward USB; original DXF Y runs from the side-port PCB edge toward GPIO. Model board-relative X = DXF Y; model board-relative Y = 85 - DXF X.",
+  "pcb": {"length": 85, "width": 56},
+  "ethernet": {
+    "dxf_top_component_bounds_xy": [65.65, 87, 2.495, 18.005],
+    "center_from_side_port_pcb_edge": 10.25,
+    "shell_width": 15.51,
+    "body_depth": 21.35,
+    "front_projection": 2,
+    "height_above_pcb_top": 13.5
+  },
+  "usb_stacks": {
+    "dxf_top_component_bounds_xy": [[69.3, 87, 21.65, 35.57], [69.3, 87, 39.65, 53.57]],
+    "centers_from_side_port_pcb_edge": [28.61, 46.61],
+    "shell_width": 13.92,
+    "body_depth": 17.7,
+    "front_projection": 2,
+    "height_above_pcb_top": 16
+  },
+  "side_port_centers_from_usb_pcb_edge": {"micro_usb": 74.4, "hdmi": 53, "audio": 31.5},
+  "side_port_top_component_bounds_xy": {
+    "micro_usb": [6.85, 14.35, -0.6, 4.71],
+    "hdmi": [24.75, 39.25, -1.5, 10.65],
+    "audio_barrel": [50.5, 56.5, -2.5, 0]
+  },
+  "notes": [
+    "XY bounds were extracted from the official DXF BOARD and TOP_COMPONENTS polylines. Front connector heights are the official PDF Z-height labels.",
+    "User-supplied side-port projections of 1, 1.5, and 2.5 mm take priority over the nominal DXF protrusions. Side-port vertical placement and reference socket dimensions still require actual-board checks.",
+    "The official nominal Ethernet right edge is 18.005 mm from the side-port PCB edge. A 28 mm capture body placed 15.5 mm to its right ends at 61.505 mm, or 5.505 mm beyond a 56 mm PCB. The user's separate 6 mm additional-width measurement differs by 0.495 mm; retain this as an unresolved dimensional discrepancy."
+  ]
+}

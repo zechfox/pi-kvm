@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "units": "mm",
+  "measurement_source": "User-provided project dimensions and follow-up descriptions",
+  "reference_view": "Looking directly at the Raspberry Pi USB and Ethernet connectors from outside the board",
+  "raspberry_pi": {
+    "model": "Raspberry Pi 2 Model B",
+    "pcb_length": null,
+    "pcb_width": null,
+    "mounting_holes": null,
+    "left_edge_to_side_ports": {
+      "micro_usb": 1,
+      "hdmi": 1.5,
+      "audio": 2.5
+    }
+  },
+  "usb_video_capture": {
+    "raspberry_pi_usb_port": {
+      "row": "bottom",
+      "column": "right"
+    },
+    "body_length": null,
+    "body_width": 28,
+    "left_shell_to_pi_ethernet_right_edge": 15.5,
+    "left_shell_to_pi_left_pcb_edge_approx": 33,
+    "left_shell_to_pi_left_pcb_edge_note": "User measured slightly more than 33 mm; this is an approximate lower reference, not an exact 33 mm dimension.",
+    "hdmi_socket_face_to_body_front_edge": 0,
+    "body_height": 13.35,
+    "body_height_is_approximate": true,
+    "body_height_note": "User revised the initial 13 mm estimate and selected 13.35 mm for CAD.",
+    "connector_positions": null,
+    "hdmi_input": {
+      "view": "Looking directly into the HDMI input, with the Raspberry Pi PCB underside as the lower vertical reference",
+      "vertical_reference": "Underside of the Raspberry Pi PCB, excluding components",
+      "shield_bottom_above_pi_pcb_underside": 1,
+      "opening_bottom_above_shield_bottom": 5,
+      "opening_top_below_shield_top": 3,
+      "opening_profile": "Wider at the top and narrower at the bottom",
+      "shield_height": null,
+      "shield_width": null,
+      "shield_depth": null,
+      "opening_height": null,
+      "opening_top_width": null,
+      "opening_bottom_width": null,
+      "opening_horizontal_offset_from_shield_center": null
+    }
+  },
+  "pi_capture_assembly": {
+    "overall_length": 147,
+    "overall_length_includes_micro_sd_protrusion": true,
+    "micro_sd_protrusion_approx": 2.5,
+    "additional_width_over_pi_pcb": 6,
+    "width_overhang_side": null,
+    "overall_width": null,
+    "overall_height": null
+  },
+  "ch9329_usb_a_assembly": {
+    "overall_length": 77,
+    "connection_to_raspberry_pi": "cable",
+    "overall_width": 16,
+    "overall_height": null,
+    "pcb_thickness": null,
+    "height_upper_bound_exclusive": 20,
+    "usb_connector": {
+      "type": "USB Type-A",
+      "gender": "female",
+      "included_in_overall_length": true,
+      "position": "At the exposed end of the CH9329 assembly",
+      "shell_bottom_above_assembly_bottom": 2,
+      "panel_mount_dimensions": null
+    },
+    "mounting_holes": null
+  },
+  "enclosure": {
+    "assembly_arrangement": null,
+    "fabrication_method": null,
+    "wall_thickness": null,
+    "assembly_clearance": null,
+    "cable_clearance": null,
+    "internal_length": null,
+    "internal_width": null,
+    "internal_height": null
+  }
+}

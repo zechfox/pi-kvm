@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="650" viewBox="0 0 1040 650" role="img" aria-labelledby="title description">
+  <title id="title">Capture HDMI input orientation and measured vertical offsets</title>
+  <desc id="description">Front view into the capture input. The casing is measured at 28 millimeters wide, with a user-selected approximate 13.35 millimeter thickness. The HDMI opening has a wider top and narrower bottom. The casing bottom is one millimeter above the Pi PCB underside. The HDMI opening bottom is five millimeters above the casing bottom, and the opening top is three millimeters below the casing top, implying a 5.35 millimeter opening height. Opening widths remain provisional.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 6 3 L 0 0 L 0 6 Z" fill="#52677a"/>
+    </marker>
+    <style>
+      text { font-family: sans-serif; fill: #24374a; }
+      .dimension { fill: none; stroke: #52677a; stroke-width: 1.5; marker-start: url(#arrow); marker-end: url(#arrow); }
+      .extension { fill: none; stroke: #95a6b5; stroke-width: 1; }
+      .label { font-size: 21px; }
+      .note { font-size: 19px; }
+    </style>
+  </defs>
+  <rect width="1040" height="650" fill="#fafbfc"/>
+  <text x="520" y="45" text-anchor="middle" font-size="27" font-weight="bold">Capture HDMI input — looking into the socket</text>
+  <text x="520" y="78" text-anchor="middle" class="note">Casing: 28 × 13.35 mm, thickness approximate; aperture profile remains provisional</text>
+  <rect x="220" y="160" width="560" height="267" rx="6" fill="#c9d9e8" stroke="#456482" stroke-width="3"/>
+  <text x="500" y="139" text-anchor="middle" class="label">Outer shield / casing</text>
+  <path d="M 350 220 L 650 220 L 610 327 L 390 327 Z" fill="#24374a" stroke="#152435" stroke-width="2"/>
+  <text x="500" y="199" text-anchor="middle" class="note">WIDER TOP</text>
+  <text x="500" y="359" text-anchor="middle" class="note">NARROWER BOTTOM</text>
+  <path class="extension" d="M 780 160 H 835 M 650 220 H 835"/>
+  <path class="dimension" d="M 815 165 V 215"/>
+  <text x="840" y="198" class="label">3 mm</text>
+  <path class="extension" d="M 390 327 H 150 M 220 427 H 150"/>
+  <path class="dimension" d="M 175 332 V 422"/>
+  <text x="100" y="385" class="label">5 mm</text>
+  <path class="extension" d="M 780 160 H 960 M 780 427 H 960"/>
+  <path class="dimension" d="M 940 165 V 422"/>
+  <text x="965" y="283" class="label">13.35</text>
+  <text x="965" y="310" font-size="16">mm</text>
+  <path d="M 175 447 H 900" stroke="#398464" stroke-width="2" stroke-dasharray="8 5"/>
+  <path class="extension" d="M 220 427 H 120 M 175 447 H 120"/>
+  <path class="dimension" d="M 135 430 V 444"/>
+  <path d="M 128 437 L 85 460" fill="none" stroke="#52677a" stroke-width="1.5"/>
+  <text x="35" y="485" class="label">1 mm</text>
+  <text x="520" y="474" text-anchor="middle" class="label" fill="#286c50">Pi PCB underside — vertical reference</text>
+  <text x="100" y="510" class="note">Shield bottom = Pi PCB underside + 1 mm</text>
+  <text x="100" y="543" class="note">HDMI opening bottom = Pi PCB underside + 6 mm</text>
+  <text x="100" y="576" class="note">HDMI opening height = 13.35 − 5 − 3 = 5.35 mm (derived)</text>
+  <text x="100" y="612" class="note">The port orientation is recorded; its exact outline remains provisional.</text>
+</svg>
