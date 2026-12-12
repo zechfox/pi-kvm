@@ -1,0 +1,26 @@
+[Unit]
+Description=Pi KVM browser console
+Wants=pi-kvm-video.service
+After=network-online.target pi-kvm-video.service
+Wants=network-online.target
+Conflicts=serial-getty@ttyAMA0.service
+
+[Service]
+User=pi-kvm
+Group=pi-kvm
+SupplementaryGroups=dialout video
+WorkingDirectory=/opt/pi-kvm
+EnvironmentFile=/etc/pi-kvm/kvm.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/python3 /opt/pi-kvm/server.py
+Restart=always
+RestartSec=3
+TimeoutStopSec=10
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+
+[Install]
+WantedBy=multi-user.target

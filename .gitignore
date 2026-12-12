@@ -1,0 +1,14 @@
+# Generated models, exports, and build output.
+/build/
+/exports/
+
+# Local editor and operating-system files.
+*.swp
+*.swo
+.DS_Store
+
+# Python caches and local KVM credentials.
+__pycache__/
+*.py[cod]
+/software/kvm.env
+Thumbs.db

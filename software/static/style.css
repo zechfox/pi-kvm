@@ -1,0 +1,35 @@
+:root { color-scheme: dark; font-family: system-ui, sans-serif; background: #10141b; color: #e5ebf5; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 18px 24px; border-bottom: 1px solid #303b4b; }
+strong { font-size: 22px; }
+.subtitle { color: #9cabc0; margin-left: 18px; font-size: 14px; }
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 16px 24px 4px; }
+button, select, a, textarea { font: inherit; font-size: 14px; }
+button, select { border: 1px solid #44536a; border-radius: 6px; background: #202c3e; color: #eef4ff; padding: 9px 12px; cursor: pointer; }
+button:hover, select:hover { background: #31415a; }
+button:focus-visible, select:focus-visible, a:focus-visible, textarea:focus-visible { outline: 2px solid #6ab8ff; outline-offset: 3px; }
+button:disabled, select:disabled { cursor: default; opacity: .45; }
+#control { background: #2458a8; border-color: #497fd0; }
+#control.active { background: #246245; border-color: #4a9b72; }
+a { color: #9fceff; padding: 9px; }
+#message { margin: 12px 24px; min-height: 1.5em; color: #b8c8df; font-size: 14px; }
+main { display: flex; justify-content: center; padding: 0 24px 20px; }
+#screen { position: relative; display: inline-flex; max-width: 100%; background: #000; line-height: 0; outline: 1px solid #344159; user-select: none; }
+#screen:focus { outline: 2px solid #6ab8ff; }
+#screen.controlling { cursor: crosshair; touch-action: none; }
+#video { display: block; width: auto; max-width: 100%; max-height: calc(100vh - 240px); height: auto; object-fit: contain; }
+#console:fullscreen { background: #10141b; overflow: auto; }
+#console:fullscreen #video { max-height: calc(100vh - 220px); }
+footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin: 0 24px 18px; color: #9cabc0; font-size: 12px; }
+.warning { color: #ffc47b; }
+dialog { width: min(900px, calc(100vw - 32px)); max-height: calc(100vh - 32px); overflow: auto; border: 1px solid #44536a; border-radius: 10px; padding: 22px; background: #151e2b; color: #e5ebf5; }
+dialog::backdrop { background: #000a; }
+dialog h2 { margin: 0 0 12px; font-size: 20px; }
+dialog p { font-size: 14px; line-height: 1.5; color: #b8c8df; }
+dialog strong { font-size: inherit; }
+dialog label { display: block; margin: 14px 0 8px; font-size: 14px; }
+dialog textarea { display: block; width: 100%; padding: 10px; resize: vertical; border: 1px solid #44536a; border-radius: 6px; background: #0c1119; color: #eef4ff; font-family: ui-monospace, monospace; }
+.dialog-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+#copy-image { display: block; max-width: 100%; max-height: 42vh; width: auto; height: auto; margin: 0 auto; cursor: crosshair; touch-action: none; background: #000; }
+@media (max-width: 640px) { header { padding: 14px; } .subtitle { display: none; } nav { padding: 12px 14px 0; } main { padding: 0 8px 16px; } #message, footer { margin-left: 14px; margin-right: 14px; } #video { max-height: none; } }

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pi KVM</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+  <script src="/static/clipboard.js" defer></script>
+</head>
+<body>
+  <header>
+    <div><strong>Pi KVM</strong><span class="subtitle">Raspberry Pi 2B · CH9329</span></div>
+    <span id="connection" role="status">Connecting…</span>
+  </header>
+  <div id="console">
+  <nav aria-label="Console controls">
+    <button id="control">Enable control</button>
+    <button id="release">Release keys</button>
+    <button id="escape" data-key="Escape">Esc</button>
+    <button data-key="Tab">Tab</button>
+    <button data-key="Enter">Enter</button>
+    <select id="special" aria-label="Special key">
+      <option value="">Send a key…</option>
+      <option value="Delete">Delete</option>
+      <option value="PrintScreen">Print Screen</option>
+      <option value="F1">F1</option><option value="F2">F2</option>
+      <option value="F3">F3</option><option value="F4">F4</option>
+      <option value="F5">F5</option><option value="F6">F6</option>
+      <option value="F7">F7</option><option value="F8">F8</option>
+      <option value="F9">F9</option><option value="F10">F10</option>
+      <option value="F11">F11</option><option value="F12">F12</option>
+    </select>
+    <button id="cad">Ctrl + Alt + Del</button>
+    <button data-key="KeyW" data-modifiers="1">Send Ctrl+W</button>
+    <select id="shortcut" aria-label="Send a shortcut to the target">
+      <option value="">Send a shortcut…</option>
+      <option value="1:KeyC">Ctrl+C</option>
+      <option value="1:KeyV">Ctrl+V (target clipboard)</option>
+      <option value="3:KeyV">Ctrl+Shift+V (target clipboard)</option>
+      <option value="1:KeyL">Ctrl+L</option>
+      <option value="1:KeyR">Ctrl+R</option>
+      <option value="1:KeyT">Ctrl+T</option>
+      <option value="1:KeyN">Ctrl+N</option>
+      <option value="4:Tab">Alt+Tab</option>
+      <option value="4:F4">Alt+F4</option>
+    </select>
+    <button id="paste">Paste text</button>
+    <button id="copy">Copy text from screen</button>
+    <button id="fullscreen">Fullscreen</button>
+    <a href="/snapshot" target="_blank" rel="noopener">Snapshot</a>
+  </nav>
+  <p id="message" role="status">Enable control, then click the video to use the target keyboard and mouse.</p>
+  <main>
+    <div id="screen" tabindex="0" role="application" aria-label="Target keyboard and mouse console">
+      <img id="video" src="/stream" alt="Live HDMI capture of the target computer" draggable="false">
+    </div>
+  </main>
+  <footer>
+    <span id="hardware">Checking hardware…</span>
+    <span id="power"></span>
+    <span id="keyboard-status" role="status">Keyboard capture off</span>
+    <span>Keyboard follows the target layout. Ctrl + Alt + Shift releases control.</span>
+  </footer>
+  <dialog id="paste-dialog" aria-labelledby="paste-title">
+    <h2 id="paste-title">Paste text to the target</h2>
+    <p>Paste your text below, then choose <strong>Type text</strong>. Use the US keyboard layout on the target. Newlines press Enter; tabs press Tab.</p>
+    <label for="paste-text">Text to type (up to 4,096 characters)</label>
+    <textarea id="paste-text" rows="8" maxlength="4096" spellcheck="false" autocomplete="off"></textarea>
+    <p id="paste-status" role="status"></p>
+    <div class="dialog-actions">
+      <button id="read-clipboard">Read clipboard</button>
+      <button id="type-text">Type text</button>
+      <button data-close="paste-dialog">Cancel</button>
+    </div>
+  </dialog>
+  <dialog id="copy-dialog" aria-labelledby="copy-title">
+    <h2 id="copy-title">Copy text from the screen</h2>
+    <p>Drag over the text in this snapshot, then choose <strong>Read selected text</strong>. Review the result before copying.</p>
+    <canvas id="copy-image" aria-label="Snapshot: drag to select an area for text recognition"></canvas>
+    <div class="dialog-actions">
+      <button id="refresh-copy">Refresh snapshot</button>
+      <button id="recognize" disabled>Read selected text</button>
+    </div>
+    <label for="copy-text">Recognized text (you can correct it here)</label>
+    <textarea id="copy-text" rows="5" spellcheck="false"></textarea>
+    <p id="copy-status" role="status"></p>
+    <div class="dialog-actions">
+      <button id="copy-clipboard">Copy to clipboard</button>
+      <button data-close="copy-dialog">Close</button>
+    </div>
+  </dialog>
+  </div>
+</body>
+</html>
